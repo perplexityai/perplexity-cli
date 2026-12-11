@@ -17,10 +17,12 @@ Download the binary for your platform and `SHA256SUMS` from the [latest release]
 ```sh
 grep pplx-aarch64-apple-darwin.bin SHA256SUMS | shasum -a 256 -c -
 chmod +x pplx-aarch64-apple-darwin.bin
-mv pplx-aarch64-apple-darwin.bin ~/.local/bin/pplx
+mkdir -p "$HOME/.local/bin"
+mv pplx-aarch64-apple-darwin.bin "$HOME/.local/bin/pplx"
+"$HOME/.local/bin/pplx" --version
 ```
 
-On Linux, use `sha256sum -c -` instead of `shasum -a 256 -c -`.
+On Linux, substitute your platform’s asset name in all three commands that name the binary, and use `sha256sum -c -` instead of `shasum -a 256 -c -`. If your shell cannot find `pplx`, add `$HOME/.local/bin` to your `PATH`.
 
 ### Supported platforms
 
