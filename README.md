@@ -2,6 +2,9 @@
 
 Perplexity's Search API in your terminal. `pplx` gives you grounded web search results and query-relevant page snippets as JSON, built for both humans and coding agents.
 
+> **Looking for the Perplexity CLI (`perplexity`)?**
+> This repository is for `pplx`, the CLI for Perplexity's Search API (`pplx search web`, `pplx content snippets`). For Perplexity Computer in your terminal (`perplexity`), visit [perplexityai/perplexity](https://github.com/perplexityai/perplexity).
+
 ## Install
 
 ```sh
